@@ -1,0 +1,17 @@
+{
+  "dbType": "OSCAR",
+  "supportDatabase": false,
+  "supportSchema": false,
+  "preserveScriptBatchExecution": true,
+  "driverConfigList": [
+    {
+      "url": "jdbc:oscar://localhost:2003/osrdb",
+      "defaultDriver": false,
+      "custom": false,
+      "downloadJdbcDriverUrls": [],
+      "jdbcDriver": "oscarJDBC8.jar",
+      "jdbcDriverClass": "com.oscar.Driver"
+    }
+  ],
+  "name": "OSCAR"
+}
